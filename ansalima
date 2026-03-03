@@ -1,0 +1,3 @@
+a="thasli","rishu","ansu"
+for y in a:
+    print(y)
